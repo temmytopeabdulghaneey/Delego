@@ -10,13 +10,10 @@ out/
 target/
 
 # Environment
-.env
-.env.local
 .env.*.local
 
 # IDE
 .idea/
-.vscode/
 *.swp
 *.swo
 .DS_Store
@@ -65,3 +62,7 @@ apps/frontend/mocks/fixtures/demo-world.json
 # Change log (internal, not for review)
 # Local changelog
 CHANGES.md
+
+# Per-session change notes (not for review)
+CHANGES-*.md
+config.bat
